@@ -10,7 +10,7 @@ Actual training and test run completed December 6, 2026. **329/381 held-out imag
 
 **Repository:** https://github.com/HonestAbeLabs/waste-classifier-itai1378
 
-The technical release contains the model, runnable source, test evidence and screenshots. No narrated demonstration or presentation video is included.
+The technical release contains the model, runnable source, test evidence, screenshots and presentation documents. No narrated demonstration or presentation video is included.
 
 ## Run the saved model
 
@@ -65,7 +65,9 @@ Next steps: collect new household photos, group by physical object, improve tras
 
 - `src/`, `models/`, `tests/`: runnable implementation, checkpoint and checks.
 - `results/`: split manifest, data audit, predictions, class metrics and measured evidence.
-- `docs/AI_ASSISTANCE.md`: eight documented assistance activities.
+- [docs/AI_usage_log.md](docs/AI_usage_log.md): eight documented AI assistance activities and applied changes.
+- `docs/AI_ASSISTANCE.md`: preserved assistance disclosure.
+- `docs/presentation.pdf` and `docs/proposal.pdf`: final presentation and corrected blueprint.
 - `docs/PROVENANCE.md`: proposal, dataset and pretrained-model attribution.
 - `data/README.md`: source, exact duplicate exclusions and dataset retrieval.
 
@@ -77,7 +79,7 @@ Risk: accuracy drops on household photos. Plan B: collect representative images 
 
 ## Attribution and AI use
 
-The earlier proposal credits **Muhammad Ayan Syed**, and is acknowledged as the concept reference. It remains unchanged. The present implementation and documents were prepared for Ibrahim Hasan with substantial Codex assistance. Independent student authorship and personal learning experiences are not claimed. See `docs/AI_ASSISTANCE.md` for the actual assistance record.
+The earlier proposal credits **Muhammad Ayan Syed**, and is acknowledged as the concept reference. It remains unchanged. The present implementation and documents were prepared for Ibrahim Hasan with substantial Codex assistance. Independent student authorship and personal learning experiences are not claimed. See the [AI usage log](docs/AI_usage_log.md) for the actual assistance record and `docs/AI_ASSISTANCE.md` for the preserved disclosure.
 
 TrashNet: Gary Thung and Mindy Yang, https://github.com/garythung/trashnet. Preserve `docs/licenses/TrashNet-MIT.txt`. Model: https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html. Source references accessed December 6, 2026.
 
