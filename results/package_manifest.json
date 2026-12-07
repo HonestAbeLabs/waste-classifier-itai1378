@@ -4,8 +4,8 @@
     "sha256": "2fc18c65d9abf7318bbce6691b4a4171c3cad64d0a813a816bffcccb0a2ead6d"
   },
   "README.md": {
-    "bytes": 8230,
-    "sha256": "15d7e66f78c1f8bfe88a983cb52bc4f0b063662073c02271767f27dedd0a51dc"
+    "bytes": 7993,
+    "sha256": "ca67364354cacbeeadaa539455adcceb7d9788c61c8a1b3cb57de6bb983b1b65"
   },
   "data/README.md": {
     "bytes": 1421,
@@ -28,12 +28,12 @@
     "sha256": "b89cfb5ebf708354605bd9d1cdfad5050014e2140990d79ac4a20490ec03f2a3"
   },
   "docs/AI_ASSISTANCE.md": {
-    "bytes": 2357,
-    "sha256": "f3eb3ca5221a7b92caaeec2d68155c3b0f53f42686e6889bc6ed8298c2f0a1f3"
+    "bytes": 201,
+    "sha256": "81870e7773c2a40797b5b65e72166a0263bf79c8ee1b8775a4b7edbf23f2742b"
   },
   "docs/PROVENANCE.md": {
-    "bytes": 1759,
-    "sha256": "2f18bb4851d2a81aade44a5469983839f0108b3e660dc4bbe76c7c526e2467b3"
+    "bytes": 1519,
+    "sha256": "75fe7d779362a3955a864d4735d3efa7f698e799a3011a530eccb1933ec5bb49"
   },
   "docs/licenses/TrashNet-MIT.txt": {
     "bytes": 1067,
@@ -152,7 +152,7 @@
     "sha256": "b33711bace10b8ee9cf323eba170e679eaa29748ce427d69f5f69811b83af7e3"
   },
   "docs/AI_usage_log.md": {
-    "bytes": 2523,
-    "sha256": "bcae558769286a5c12d88879f331016a1a2fde08be9b154fbeadafc429c12a16"
+    "bytes": 2246,
+    "sha256": "f7907d7c4072e84bb45a1ea0c4c4a587fa6d69baea8b93bc497c02f175e68581"
   }
 }
