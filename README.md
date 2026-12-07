@@ -4,6 +4,35 @@
 
 This local app estimates the material of one photographed waste item: cardboard, glass, metal, paper, plastic or trash. It provides the top three model scores and a review cue, then asks the user to check local disposal rules. It does not determine municipal recyclability, detect multiple objects or operate a robot.
 
+## Blueprint
+
+**Problem.** Household and classroom users can struggle to identify the material of crumpled, dirty or mixed waste. A material estimate gives them a starting point for checking the appropriate local disposal rules.
+
+**Solution.** A user uploads one centered waste-item photo to a local browser app. A classifier returns its estimated material and ranked alternatives so the user can review the suggestion.
+
+**Tier 1 and technical approach.** One supervised image classifier solves one material-recognition task, keeping the scope feasible on existing hardware. PyTorch and torchvision provide a frozen MobileNetV3 Small feature extractor with a trainable six-category head.
+
+**Data plan.** Use [TrashNet](https://github.com/garythung/trashnet) by Gary Thung and Mindy Yang: 2,527 source images labeled cardboard, glass, metal, paper, plastic or trash. Audit decoded-pixel duplicates and label conflicts before a stratified training/validation/test split. The audit excludes six conflicting-label files, leaving 2,521 images. Source details are in [data/README.md](data/README.md).
+
+| Success measure | Target | Evaluation plan |
+|---|---|---|
+| Primary: classification accuracy | At least 85% | Held-out stratified test set, after validation-only model selection |
+| Secondary: latency | Under 1 second per image | Warm local CPU, including image decoding and prediction |
+
+### Milestone plan
+
+The week numbers follow the assignment's 16-week planning template. Actual submission deadlines are those shown in Canvas. This is the project plan, not a record of historical completion dates.
+
+| Week | Phase | Goal / evidence | Deliverable |
+|---|---|---|---|
+| 10 | Blueprint | Scope, data source and success targets | Proposal slides |
+| 11 | First working demo | A pretrained model processes a few real images end to end | Basic application |
+| 12–13 | Make it yours | Train the waste-category head and add application logic | Saved checkpoint and app |
+| 14 | Improve and measure | Held-out metrics, confusion matrix and failure analysis | Evaluation report |
+| 15 | Package and present | Code, README, narrated demo, slides and presentation | Final project delivery |
+
+The first demo precedes full dataset preparation and classifier training. The [proposal slides](docs/proposal.pdf) summarize this blueprint. Risks, alternatives and compute costs appear below; the [AI usage log](docs/AI_usage_log.md) records the assistance used.
+
 ## Measured result
 
 Actual training and test run completed December 6, 2026. **329/381 held-out images correct, 86.35% accuracy, macro F1 0.843.** The original targets were at least 85% accuracy and below one second per image. A randomized CPU application benchmark on Apple M5 measured **33.7 ms median and 35.2 ms p95** across 50 images after five warmups. This excludes startup and browser/HTTP overhead. Results apply to this TrashNet split. A 95% Wilson accuracy interval is 82.5–89.4%, and household-photo performance is unmeasured.
