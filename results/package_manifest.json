@@ -4,8 +4,8 @@
     "sha256": "2fc18c65d9abf7318bbce6691b4a4171c3cad64d0a813a816bffcccb0a2ead6d"
   },
   "README.md": {
-    "bytes": 7993,
-    "sha256": "ca67364354cacbeeadaa539455adcceb7d9788c61c8a1b3cb57de6bb983b1b65"
+    "bytes": 10443,
+    "sha256": "6380ccaf4b0beca0b7ec11282d1d7a1599b2456b9937938defdbea36f2610e6d"
   },
   "data/README.md": {
     "bytes": 1421,
@@ -20,12 +20,12 @@
     "sha256": "e84f2b139f7e0e76f8e97cb48b2c61cda2ead292e3fbd6ce2a61503f0e0ce334"
   },
   "deliverables/MD_Hasan_Ibrahim_ITAI1378.pdf": {
-    "bytes": 1461973,
-    "sha256": "454edfd24d76ffa6715faa04c0e853d4383b620b8f60f7748cd21d501f7e718f"
+    "bytes": 1466475,
+    "sha256": "fd7a21fd0c691044b963e161ad0ee59ce402913feb33fc26fd3cfa26763db937"
   },
   "deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx": {
-    "bytes": 58451,
-    "sha256": "b89cfb5ebf708354605bd9d1cdfad5050014e2140990d79ac4a20490ec03f2a3"
+    "bytes": 58446,
+    "sha256": "63c1b25cd0dc4a935ddc16c6078ba711adf4aed9cf983e5f118bde0c9beaae89"
   },
   "docs/AI_ASSISTANCE.md": {
     "bytes": 201,
@@ -44,8 +44,8 @@
     "sha256": "084bfed1ad57fa8c2cfd1184b36c9ee1095ffaa12924c3f8bf44bc1b3b3c725a"
   },
   "docs/proposal.pdf": {
-    "bytes": 1461973,
-    "sha256": "454edfd24d76ffa6715faa04c0e853d4383b620b8f60f7748cd21d501f7e718f"
+    "bytes": 1466475,
+    "sha256": "fd7a21fd0c691044b963e161ad0ee59ce402913feb33fc26fd3cfa26763db937"
   },
   "models/waste_classifier.pt": {
     "bytes": 4144559,
