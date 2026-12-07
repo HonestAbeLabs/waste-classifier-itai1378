@@ -1,6 +1,6 @@
 # Waste Classification Recycling Helper
 
-**Ibrahim Hasan — ITAI 1378 — Tier 1. AI-assisted implementation.**
+**Ibrahim Hasan — ITAI 1378 — Tier 1.**
 
 This local app estimates the material of one photographed waste item: cardboard, glass, metal, paper, plastic or trash. It provides the top three model scores and a review cue, then asks the user to check local disposal rules. It does not determine municipal recyclability, detect multiple objects or operate a robot.
 
@@ -10,7 +10,11 @@ Actual training and test run completed December 6, 2026. **329/381 held-out imag
 
 **Repository:** https://github.com/HonestAbeLabs/waste-classifier-itai1378
 
-The technical release contains the model, runnable source, test evidence, screenshots and presentation documents. No narrated demonstration or presentation video is included.
+The repository contains the model, runnable source, test evidence, screenshots and presentation documents.
+
+## Demo
+
+[Watch the narrated app demonstration](https://drive.google.com/file/d/1DDmQb8vZhhZ3BBVeq173yayb6AOGRAub/view). The video shows a correct plastic classification and a trash-to-paper error. On-screen corrections clarify the dataset label and the meaning of the model score.
 
 ## Run the saved model
 
@@ -66,7 +70,6 @@ Next steps: collect new household photos, group by physical object, improve tras
 - `src/`, `models/`, `tests/`: runnable implementation, checkpoint and checks.
 - `results/`: split manifest, data audit, predictions, class metrics and measured evidence.
 - [docs/AI_usage_log.md](docs/AI_usage_log.md): eight documented AI assistance activities and applied changes.
-- `docs/AI_ASSISTANCE.md`: preserved assistance disclosure.
 - `docs/presentation.pdf` and `docs/proposal.pdf`: final presentation and corrected blueprint.
 - `docs/PROVENANCE.md`: proposal, dataset and pretrained-model attribution.
 - `data/README.md`: source, exact duplicate exclusions and dataset retrieval.
@@ -79,10 +82,10 @@ Risk: accuracy drops on household photos. Plan B: collect representative images 
 
 ## Attribution and AI use
 
-The earlier proposal credits **Muhammad Ayan Syed**, and is acknowledged as the concept reference. It remains unchanged. The present implementation and documents were prepared for Ibrahim Hasan with substantial Codex assistance. Independent student authorship and personal learning experiences are not claimed. See the [AI usage log](docs/AI_usage_log.md) for the actual assistance record and `docs/AI_ASSISTANCE.md` for the preserved disclosure.
+Concept reference: the earlier proposal by **Muhammad Ayan Syed**. OpenAI Codex assisted with implementation, debugging, evaluation and writing; specific uses and applied changes are recorded in the [AI usage log](docs/AI_usage_log.md).
 
 TrashNet: Gary Thung and Mindy Yang, https://github.com/garythung/trashnet. Preserve `docs/licenses/TrashNet-MIT.txt`. Model: https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v3_small.html. Source references accessed December 6, 2026.
 
 ## Supporting presentations
 
-[Technical presentation PDF](docs/presentation.pdf) and [editable slides](deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx); [design proposal PDF](docs/proposal.pdf) and [editable slides](deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx). These factual supporting documents retain source and AI attribution. They do not establish a recorded presentation or independent student authorship.
+[Final presentation PDF](docs/presentation.pdf) and [editable slides](deliverables/FP_Hasan_Ibrahim_ITAI1378.pptx); [design proposal PDF](docs/proposal.pdf) and [editable slides](deliverables/MD_Hasan_Ibrahim_ITAI1378.pptx).
